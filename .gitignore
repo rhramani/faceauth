@@ -13,7 +13,6 @@ dist-ssr
 *.local
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -30,10 +29,9 @@ dist-ssr
 node_modules/
 
 # Ignore environment files
-.env
-.env.local
 
 # Ignore package.json & lock file (if you really want to exclude them)
 package.json
 package-lock.json
 yarn.lock
+config.bat
